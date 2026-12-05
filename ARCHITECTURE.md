@@ -17,8 +17,11 @@ src/
     spec.ts                  channels (axes, color), settings, resolve(): every availability rule
     model.ts                 Table + resolved settings → per-axis unit positions (Float32Array, NaN = missing),
                              colour batches, gap counts; runs() splits a line at missing values (pure)
+    brush.ts                 brushes in data units, AND selection, brush ↔ pixels, readable constraints (pure)
+    derive.ts                numeric columns switched to categories → the table the chart works with (pure)
+    geometry.ts              smooth/bundled curves: knots, β attraction, Bézier segments (pure; as in the bundling slides)
     layout.ts                axis x positions, plot top/bottom, title wrapping (pure)
-    layers/                  polylines.ts paints the batches; frame.ts is what a layer gets
+    layers/                  polylines.ts strokes each row (straight/smooth/bundled, highlight, drag preview); frame.ts
     ParallelView.tsx         canvas for lines + SVG for axes, ticks, titles, units, missing counts
     ParallelControls.tsx     left panel
   App.tsx                    header, dataset picker, title/subtitle, legend, footer
@@ -27,8 +30,10 @@ src/
 ## Data flow
 ```
 manifest → loadDataset → Table
-Table + settings → resolve()      effective axes, colour + reasons for disabled options
-                 → buildModel()   u ∈ [0,1] per axis and row (NaN = missing), colour batches   (on axis/colour change)
+Table + asCategories → deriveTable()  switched numeric columns become categorical (values unchanged)
+Table + settings → resolve()      axis specs (order, invert, log, range source), colour scheme, line options + reasons
+                 → buildModel()   u ∈ [0,1] per axis and row (inversion applied; NaN = missing), colour classes and
+                                  batches, group midpoints for bundling                         (on axis/colour change)
 width            → layout()       axis x, plot top/bottom                                      (on resize)
                  → layers.draw()  one canvas path per colour batch
 ```

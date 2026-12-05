@@ -48,7 +48,25 @@
           "petalWidth",
           "species"
         ],
-        "color": "species"
+        "color": "species",
+        "domains": {
+          "sepalLength": [
+            4,
+            8
+          ],
+          "sepalWidth": [
+            2,
+            4.5
+          ],
+          "petalLength": [
+            1,
+            7
+          ],
+          "petalWidth": [
+            0,
+            2.5
+          ]
+        }
       }
     }
   },
@@ -100,7 +118,25 @@
           "petalWidth",
           "species"
         ],
-        "color": "species"
+        "color": "species",
+        "domains": {
+          "sepalLength": [
+            4,
+            8
+          ],
+          "sepalWidth": [
+            2,
+            4.5
+          ],
+          "petalLength": [
+            1,
+            7
+          ],
+          "petalWidth": [
+            0,
+            2.5
+          ]
+        }
       }
     }
   },

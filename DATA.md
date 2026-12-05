@@ -5,10 +5,16 @@ Raw files go in `data/` (unedited). `python3 scripts/prepare_data.py` writes the
 
 ## Manifest entry (parallel coordinates part)
 ```json
-"defaults": {"parallel": {"axes": ["sepalLength", "sepalWidth", "petalLength", "petalWidth", "species"], "color": "species"}}
+"defaults": {"parallel": {
+  "axes": ["sepalLength", "sepalWidth", "petalLength", "petalWidth", "species"], "color": "species",
+  "domains": {"sepalLength": [4, 8], "sepalWidth": [2, 4.5], "petalLength": [1, 7], "petalWidth": [0, 2.5]},
+  "log": [], "invert": []
+}}
 ```
 - `axes`: suggested axis order. Unknown columns, the id column and categorical columns with more than 30 categories are ignored.
 - `color`: suggested Color column, or `null` for none. Omitted: the first categorical column with 2–12 groups.
+- `domains`: fixed ranges for the *Fixed* range mode, in data units. Used only where the range covers all of the column's data.
+- `log`, `invert`: axes that start on a log scale or inverted (students can change both).
 - Columns, labels, units, ordinal `order`, `hidden` and `idColumn` work as in scatterplot-vis-explorer.
 
 ## Datasets

@@ -10,7 +10,7 @@ export interface Layout {
   labelWidth: number;
 }
 
-export const MARGIN = {left: 56, right: 96, top: 66, bottom: 34};
+export const MARGIN = {left: 56, right: 96, top: 80, bottom: 34};
 
 export function chartHeight(width: number): number {
   return Math.round(Math.max(380, Math.min(600, width * 0.52)));

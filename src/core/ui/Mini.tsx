@@ -7,7 +7,11 @@ export function Mini({kind, compact = false}: {kind: string; compact?: boolean})
   const dots = (pts: number[][], r = 2.2, o = 0.85) => pts.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={r} fill={c} opacity={o} />);
   const cloud = [[16, 27], [22, 24], [26, 28], [30, 19], [34, 22], [38, 16], [44, 18], [48, 12], [54, 14], [60, 9], [28, 25], [41, 21]];
   const hex = (x: number, y: number, o: number, k: number) => <path key={k} d={`M${x} ${y - 6}l5.2 3v6l-5.2 3l-5.2 -3v-6Z`} fill={c} opacity={o} />;
+  const pcAxes = <path d="M10 4V36M38 4V36M66 4V36" stroke={soft} strokeWidth="1.5" />;
   const content: Record<string, ReactNode> = {
+    straight: <>{pcAxes}<path d="M10 10L38 26L66 14M10 30L38 12L66 28" fill="none" stroke={c} strokeWidth="1.4" /></>,
+    smooth: <>{pcAxes}<path d="M10 10C19 13 29 23 38 26S57 17 66 14M10 30C19 26 29 15 38 12S57 25 66 28" fill="none" stroke={c} strokeWidth="1.4" /></>,
+    bundled: <>{pcAxes}<path d="M10 8C20 18 28 20 38 22S56 20 66 12M10 14C20 20 28 20 38 24S56 20 66 16M10 32C20 22 30 14 38 14S56 22 66 30" fill="none" stroke={c} strokeWidth="1.3" /></>,
     points: <>{axes}{dots(cloud)}</>,
     heatmap: <>{axes}{[[20, 26, .25], [30.4, 26, .55], [25.2, 17, .5], [35.6, 17, 1], [46, 17, .7], [40.8, 8, .45], [51.2, 8, .3], [56.4, 17, .2]].map(([x, y, o], i) => hex(x, y, o, i))}</>,
     clusters: <>{axes}
