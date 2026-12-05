@@ -1,0 +1,354 @@
+[
+  {
+    "id": "iris-course",
+    "title": "Iris · course subset (30 specimens)",
+    "file": "iris-course.csv",
+    "description": "The 30-specimen teaching subset used on the lecture slides: ten per species (UCI rows 1–10, 51–60, 101–110). Species are supplied labels.",
+    "note": "This is a subset of the 150-record Iris dataset, not the full data.",
+    "status": "ready",
+    "format": "csv",
+    "source": "Fisher (1936), Iris · UCI Machine Learning Repository",
+    "sourceUrl": "https://doi.org/10.24432/C56C76",
+    "license": "CC BY 4.0",
+    "idColumn": "id",
+    "columns": {
+      "id": {
+        "hidden": true
+      },
+      "row": {
+        "hidden": true,
+        "label": "UCI row"
+      },
+      "species": {
+        "label": "Species"
+      },
+      "sepalLength": {
+        "label": "Sepal length",
+        "unit": "cm"
+      },
+      "sepalWidth": {
+        "label": "Sepal width",
+        "unit": "cm"
+      },
+      "petalLength": {
+        "label": "Petal length",
+        "unit": "cm"
+      },
+      "petalWidth": {
+        "label": "Petal width",
+        "unit": "cm"
+      }
+    },
+    "defaults": {
+      "parallel": {
+        "axes": [
+          "sepalLength",
+          "sepalWidth",
+          "petalLength",
+          "petalWidth",
+          "species"
+        ],
+        "color": "species"
+      }
+    }
+  },
+  {
+    "id": "iris",
+    "title": "Iris · all 150 specimens",
+    "file": "iris.csv",
+    "description": "Fisher’s Iris data: 150 specimens, 50 per species, four measurements in cm. Species are supplied labels.",
+    "status": "ready",
+    "format": "csv",
+    "source": "Fisher (1936), Iris · UCI Machine Learning Repository",
+    "sourceUrl": "https://doi.org/10.24432/C56C76",
+    "license": "CC BY 4.0",
+    "idColumn": "id",
+    "columns": {
+      "id": {
+        "hidden": true
+      },
+      "row": {
+        "hidden": true,
+        "label": "UCI row"
+      },
+      "species": {
+        "label": "Species"
+      },
+      "sepalLength": {
+        "label": "Sepal length",
+        "unit": "cm"
+      },
+      "sepalWidth": {
+        "label": "Sepal width",
+        "unit": "cm"
+      },
+      "petalLength": {
+        "label": "Petal length",
+        "unit": "cm"
+      },
+      "petalWidth": {
+        "label": "Petal width",
+        "unit": "cm"
+      }
+    },
+    "defaults": {
+      "parallel": {
+        "axes": [
+          "sepalLength",
+          "sepalWidth",
+          "petalLength",
+          "petalWidth",
+          "species"
+        ],
+        "color": "species"
+      }
+    }
+  },
+  {
+    "id": "cwur",
+    "title": "World university rankings · CWUR 2014–2015",
+    "status": "ready",
+    "file": "cwur.csv",
+    "format": "csv",
+    "description": "Center for World University Rankings (CWUR): 1,000 universities per year, 2014 and 2015. Rank columns: 1 = best",
+    "source": "Kaggle · World University Rankings (mylesoneill)",
+    "note": "2012–2013 editions (top 100 only, different methodology) are excluded. Lower rank = better on every rank column.",
+    "columns": {
+      "institution": {
+        "hidden": true
+      },
+      "world_rank": {
+        "label": "World rank",
+        "unit": "rank"
+      },
+      "country": {
+        "label": "Country"
+      },
+      "national_rank": {
+        "label": "National rank",
+        "unit": "rank"
+      },
+      "quality_of_education": {
+        "label": "Quality of education",
+        "unit": "rank"
+      },
+      "alumni_employment": {
+        "label": "Alumni employment",
+        "unit": "rank"
+      },
+      "quality_of_faculty": {
+        "label": "Quality of faculty",
+        "unit": "rank"
+      },
+      "publications": {
+        "label": "Publications",
+        "unit": "rank"
+      },
+      "influence": {
+        "label": "Influence",
+        "unit": "rank"
+      },
+      "citations": {
+        "label": "Citations",
+        "unit": "rank"
+      },
+      "broad_impact": {
+        "label": "Broad impact",
+        "unit": "rank"
+      },
+      "patents": {
+        "label": "Patents",
+        "unit": "rank"
+      },
+      "score": {
+        "label": "Score"
+      },
+      "year": {
+        "label": "Year"
+      }
+    },
+    "defaults": {
+      "parallel": {
+        "axes": [
+          "world_rank",
+          "quality_of_education",
+          "alumni_employment",
+          "quality_of_faculty",
+          "publications",
+          "influence",
+          "citations",
+          "broad_impact",
+          "patents",
+          "score"
+        ],
+        "color": "year"
+      }
+    },
+    "sourceUrl": "https://www.kaggle.com/datasets/mylesoneill/world-university-rankings",
+    "idColumn": "institution"
+  },
+  {
+    "id": "patients",
+    "title": "Patient health & lifestyle risk",
+    "status": "ready",
+    "file": "patients.csv",
+    "format": "csv",
+    "description": "Global patient health and lifestyle risk dataset: 10,000 patients, 22 countries, 2010–2024",
+    "source": "Kaggle · Global Patient Health Lifestyle Risk (strsheraz)",
+    "columns": {
+      "patient_id": {
+        "hidden": true
+      },
+      "year": {
+        "label": "Year"
+      },
+      "country": {
+        "label": "Country"
+      },
+      "age": {
+        "label": "Age",
+        "unit": "years"
+      },
+      "gender": {
+        "label": "Gender"
+      },
+      "height_cm": {
+        "label": "Height",
+        "unit": "cm"
+      },
+      "weight_kg": {
+        "label": "Weight",
+        "unit": "kg"
+      },
+      "bmi": {
+        "label": "BMI",
+        "unit": "kg/m²"
+      },
+      "smoking_status": {
+        "label": "Smoking",
+        "order": [
+          "never",
+          "former",
+          "current"
+        ]
+      },
+      "alcohol_consumption_level": {
+        "label": "Alcohol",
+        "order": [
+          "none",
+          "low",
+          "moderate",
+          "high"
+        ]
+      },
+      "physical_activity_level": {
+        "label": "Physical activity",
+        "order": [
+          "low",
+          "moderate",
+          "high"
+        ]
+      },
+      "diet_quality_score": {
+        "label": "Diet quality (1–10)"
+      },
+      "sleep_hours_per_day": {
+        "label": "Sleep",
+        "unit": "h/day"
+      },
+      "stress_level_score": {
+        "label": "Stress (1–10)"
+      },
+      "blood_pressure_systolic": {
+        "label": "Systolic BP",
+        "unit": "mmHg"
+      },
+      "blood_pressure_diastolic": {
+        "label": "Diastolic BP",
+        "unit": "mmHg"
+      },
+      "cholesterol_level_mg_dl": {
+        "label": "Cholesterol",
+        "unit": "mg/dL"
+      },
+      "glucose_level_mg_dl": {
+        "label": "Glucose",
+        "unit": "mg/dL"
+      },
+      "heart_rate_bpm": {
+        "label": "Heart rate",
+        "unit": "bpm"
+      },
+      "family_history_disease": {
+        "label": "Family history",
+        "order": [
+          "no",
+          "yes"
+        ]
+      },
+      "diabetes_risk_score": {
+        "label": "Diabetes risk"
+      },
+      "cardiovascular_risk_score": {
+        "label": "Cardiovascular risk"
+      },
+      "obesity_risk_score": {
+        "label": "Obesity risk"
+      },
+      "mental_health_score": {
+        "label": "Mental health"
+      },
+      "hospital_visits_per_year": {
+        "label": "Hospital visits / year"
+      },
+      "medication_usage": {
+        "label": "Medication",
+        "order": [
+          "none",
+          "occasional",
+          "regular"
+        ]
+      },
+      "healthcare_cost_usd": {
+        "label": "Healthcare cost",
+        "unit": "USD"
+      },
+      "insurance_status": {
+        "label": "Insurance",
+        "order": [
+          "uninsured",
+          "partial",
+          "insured"
+        ]
+      },
+      "urban_or_rural": {
+        "label": "Urban / rural"
+      },
+      "life_expectancy_estimate": {
+        "label": "Life expectancy estimate",
+        "unit": "years"
+      },
+      "mortality_risk_score": {
+        "label": "Mortality risk"
+      }
+    },
+    "defaults": {
+      "parallel": {
+        "axes": [
+          "age",
+          "bmi",
+          "physical_activity_level",
+          "sleep_hours_per_day",
+          "stress_level_score",
+          "blood_pressure_systolic",
+          "cholesterol_level_mg_dl",
+          "glucose_level_mg_dl",
+          "cardiovascular_risk_score"
+        ],
+        "color": "smoking_status"
+      }
+    },
+    "sourceUrl": "https://www.kaggle.com/datasets/strsheraz/global-patient-health-lifestyle-risk",
+    "idColumn": "patient_id"
+  }
+]
